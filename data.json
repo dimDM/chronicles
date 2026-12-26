@@ -904,16 +904,16 @@
   "at": 1798301363867
  },
  "blackbeard": {
-  "body": "A warm-hearted dwarf without a beard. His friends shaved it off one night for a joke, and he still weeps for it quietly. He teaches Erelith to fight with knives, and he cured Southord of his fear of heights by throwing him off the mast on a rope. When they parted in Calimport, Southord gave him a Belt of Dwarvenkind.",
+  "body": "A warm-hearted man without a beard. His friends shaved it off one night for a joke, and he still weeps for it quietly. He teaches Erelith to fight with knives, and he cured Southord of his fear of heights by throwing him off the mast on a rope. When they parted in Calimport, Southord gave him a Belt of Dwarvenkind.\n\nHe is very fond of the group. At night he still thinks about the talks he had with Southord and he wishes that their paths cross again.",
   "img": "63f6be5eb9a48e890fc8e987.webp",
   "kind": "npc",
   "order": 150,
   "scene": "",
-  "sub": "Dwarf, lookout of the Black Monkey",
+  "sub": "lookout of the Black Monkey",
   "title": "Blackbeard",
   "wiki": "",
   "cut": "",
-  "at": 1798301563182
+  "at": 1798322430616
  },
  "ajani": {
   "body": "A tabaxi warrior in the shape of a white tiger, two metres tall, who fights with two daggers. He is agile aggresive and dangerous. He has been tasked to find the party. So far they have met him twice, and the second time it took Captain Jimmy, a hole in the deck and the oath of Calimport to be rid of him.",
