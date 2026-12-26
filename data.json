@@ -264,16 +264,17 @@
   "wiki": ""
  },
  "manshoon": {
-  "at": 1798289196964,
   "body": "Few names in Faerûn are spoken as quietly as this one. Manshoon founded the Zhentarim, the Black Network, and from Zhentil Keep he spun it into a web of spies, soldiers and merchants that reached across half a continent.\n\nHe is said to have made killing him pointless. When his own allies finally struck him down, a dozen or more clones woke at once, each of them certain that he was the true Manshoon, and set about murdering all the others. Those years are remembered as the Manshoon Wars. Not all of the clones were accounted for.",
   "em": "e1",
-  "img": "",
+  "img": "d3defff7e5881019ec260636.webp",
   "kind": "npc",
   "order": 10,
   "scene": "",
   "sub": "Archmage, founder of the Zhentarim",
   "title": "Manshoon",
-  "wiki": "https://forgottenrealms.fandom.com/wiki/Manshoon"
+  "wiki": "https://forgottenrealms.fandom.com/wiki/Manshoon",
+  "cut": "",
+  "at": 1798299568885
  },
  "songal": {
   "at": 1798289198270,
