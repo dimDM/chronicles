@@ -855,14 +855,15 @@
  },
  "helm": {
   "body": "The god of guardians and protectors, called the Watcher and the Vigilant One. Sir Karlos was his paladin. When Karlos took up the demon's sword, Helm took his eyes.",
-  "img": "",
+  "img": "874c30e8218639b871b79d62.webp",
   "kind": "npc",
   "order": 124,
   "scene": "",
   "sub": "The Watcher, god of guardians",
   "title": "Helm",
   "wiki": "https://forgottenrealms.fandom.com/wiki/Helm",
-  "at": 1798297893756
+  "cut": "",
+  "at": 1798300706973
  },
  "nord": {
   "body": "He runs the Singing Siren in Scardale, and he is one of the exiles who still dream of raising Tethyamar again. He knew Southord for a countryman by his clothes and his beard, and he arranged the meeting with Raven, though he warned the party against it.",
