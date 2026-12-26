@@ -798,15 +798,15 @@
   "at": 1798297893756
  },
  "gamp": {
-  "body": "An old and unhurried treant who let the party cross his forest in exchange for a favour. He gave Nurion the Staff of the Python, and led them all to his sick friend.",
+  "body": "An old and unhurried treant who let the party cross his forest in exchange for a favour. He took a liking in Nurion and gave him the Staff of the Python, and led them all to his sick friend.",
   "img": "",
   "kind": "npc",
   "order": 108,
   "scene": "",
   "sub": "Treant of Cormanthor",
-  "title": "Gamp",
+  "title": "Gump",
   "wiki": "",
-  "at": 1798297893756
+  "at": 1798298110952
  },
  "sicktree": {
   "body": "Blight had nearly turned him into one of the undead. The party saved him, over the objections of Sir Karlos, and he gave them a wisp of light to guide them home.",
