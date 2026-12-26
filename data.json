@@ -915,14 +915,15 @@
  },
  "borat": {
   "body": "Captain Jimmy hired him, disliked his work, and kicked him into the harbour. The party fished him out, and he sold them a chart of the sea at a very good price.",
-  "img": "",
+  "img": "9bdf7eb5b3d7f06624f6218f.webp",
   "kind": "npc",
   "order": 146,
   "scene": "",
   "sub": "Mapmaker",
   "title": "Borat",
   "wiki": "",
-  "at": 1798297893756
+  "cut": "",
+  "at": 1798301332470
  },
  "alexkai": {
   "body": "He grew up in a monastery that Lusaem destroyed during the Manshoon Wars. Years later Lusaem killed his fellow monster hunters too, and only Alex was fast enough to escape. He has sworn to avenge them.\n\nHe is an extraordinary fighter, and put Sir Karlos on the deck in two movements. There is something strange between the two of them. When they touch, they seem to share each other's memories.",
