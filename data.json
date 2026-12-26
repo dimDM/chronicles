@@ -877,17 +877,6 @@
   "cut": "",
   "at": 1798300777540
  },
- "goldlock": {
-  "body": "He travelled with the merchant caravan that took Southord in, and died defending it from bandits.",
-  "img": "",
-  "kind": "npc",
-  "order": 130,
-  "scene": "",
-  "sub": "Southord's mentor",
-  "title": "Goldlock",
-  "wiki": "",
-  "at": 1798297893756
- },
  "karsus": {
   "body": "He wrote half of the book about cloning that the party found in the Zhentarim headquarters. The other half was Manshoon's.",
   "img": "",
