@@ -720,5 +720,16 @@
   "title": "Eldath",
   "wiki": "https://forgottenrealms.fandom.com/wiki/Eldath",
   "at": 1798296758558
+ },
+ "ghaunadaur": {
+  "body": "An ancient being of oozes, outcasts and abominations, said to be touched by the Far Realm. It speaks mind to mind, bluntly and seldom. Those who worship it falsely are sometimes rewarded with lasting gifts, and sometimes simply devoured, and it does not appear to think the difference important.\n\nIt is the patron of Erelith Baenre.",
+  "img": "",
+  "kind": "npc",
+  "order": 74,
+  "scene": "",
+  "sub": "The Elder Eye, That Which Lurks",
+  "title": "Ghaunadaur",
+  "wiki": "https://forgottenrealms.fandom.com/wiki/Ghaunadaur",
+  "at": 1798296765974
  }
 }
