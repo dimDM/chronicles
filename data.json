@@ -59,6 +59,193 @@
   "title": "Entry 5",
   "wiki": ""
  },
+ "it01": {
+  "at": 1798294935137,
+  "body": "A living eye, mauve in colour, sealed in a sphere of glass. Erelith found it in the robes of Lethchauntos. It shows her visions of what is to come. Anyone else who looks into it sinks into an abyss, and is hurt.",
+  "img": "",
+  "kind": "item",
+  "order": 10,
+  "scene": "",
+  "sub": "Erelith",
+  "title": "The mauve eye",
+  "wiki": ""
+ },
+ "it02": {
+  "at": 1798294935137,
+  "body": "No one else in the party could move it. Mayvel lifted it with one hand. Nobody knows why.",
+  "img": "",
+  "kind": "item",
+  "order": 20,
+  "scene": "",
+  "sub": "Mayvel",
+  "title": "The axe of Lethchauntos",
+  "wiki": ""
+ },
+ "it03": {
+  "at": 1798294935138,
+  "body": "A gift from the treant Gamp. Thrown to the ground, it becomes a giant snake that obeys its bearer. Nurion has named the snake Hubert.",
+  "img": "",
+  "kind": "item",
+  "order": 30,
+  "scene": "",
+  "sub": "Nurion",
+  "title": "Staff of the Python",
+  "wiki": ""
+ },
+ "it04": {
+  "at": 1798294935138,
+  "body": "There is a demon inside it, and it never stops talking. It was this sword that first gave Karlos back his sight. By a bargain made inside the sword, he may take refuge there when he is close to death. He does not know the demon's name. The guard who touched the sword in Archendale lost his mind and slaughtered everyone in his path.",
+  "img": "",
+  "kind": "item",
+  "order": 40,
+  "scene": "",
+  "sub": "Sir Karlos",
+  "title": "The black longsword",
+  "wiki": ""
+ },
+ "it08": {
+  "at": 1798294935139,
+  "body": "It fell at their feet when Myrna vanished. Its needle pointed to the library of Lethchauntos.",
+  "img": "",
+  "kind": "item",
+  "order": 80,
+  "scene": "",
+  "sub": "The party",
+  "title": "Myrna's compass",
+  "wiki": ""
+ },
+ "it09": {
+  "at": 1798294935139,
+  "body": "Manshoon crushed it in his hand, and a map of constellations appeared. Myrna says that it leads to something very old and magical.",
+  "img": "",
+  "kind": "item",
+  "order": 90,
+  "scene": "",
+  "sub": "Destroyed",
+  "title": "The gem of Elminster",
+  "wiki": ""
+ },
+ "it11": {
+  "at": 1798294935138,
+  "body": "A plain book in grey canvas, holding the recipes of the deadliest poisons in Faerûn, and the antidotes to them. Nath wrote it to fight those poisons, not to use them. The party found it in his library, and lost it when Manshoon threw them into the dungeons of Archendale.",
+  "img": "",
+  "kind": "item",
+  "order": 22,
+  "scene": "",
+  "sub": "Taken by Manshoon",
+  "title": "The Nathlum",
+  "wiki": "https://forgottenrealms.fandom.com/wiki/The_Nathlum"
+ },
+ "it12": {
+  "at": 1798294935138,
+  "body": "The private diary of the wizard the world calls Lethchauntos. It gives his true name, and proves that he was a good man, badly remembered.",
+  "img": "",
+  "kind": "item",
+  "order": 24,
+  "scene": "",
+  "sub": "The party",
+  "title": "The diary of Nath",
+  "wiki": ""
+ },
+ "it13": {
+  "at": 1798294935139,
+  "body": "A stranger in the harbour of Scardale pushed it onto his finger after reading his palm. It will not come off, and nobody knows what it does. It shone in the harbour of Starmantle while the Serenity was passing, and faded as the ship drew away.",
+  "img": "",
+  "kind": "item",
+  "order": 65,
+  "scene": "",
+  "sub": "Doug",
+  "title": "The fortune teller's ring",
+  "wiki": ""
+ },
+ "it14": {
+  "at": 1798294935139,
+  "body": "The Crown, the Gauntlet and the Breastplate of Tethyamar belonged to the royal family of the fallen kingdom. They were made by dwarves alone, and are as near to divine as anything can be that no god has touched. Only the royal blood can use them. The dwarves believe that whoever of that blood wears all three will win back the kingdom.",
+  "img": "",
+  "kind": "item",
+  "order": 110,
+  "scene": "",
+  "sub": "Scattered",
+  "title": "The royal arms of Tethyamar",
+  "wiki": ""
+ },
+ "it15": {
+  "at": 1798294935140,
+  "body": "A metal gauntlet set with jewels. It lay behind powerful magic in the Zhentarim headquarters in Scardale, until the party found the key on the body of a cultist and took it.",
+  "img": "",
+  "kind": "item",
+  "order": 120,
+  "scene": "",
+  "sub": "The party",
+  "title": "The jewelled gauntlet",
+  "wiki": ""
+ },
+ "it16": {
+  "at": 1798294935140,
+  "body": "Found beside a chamber of acid in the Zhentarim headquarters. Half of it was written by the wizard Karsus and half by Manshoon, and its subject is cloning. The demon in Sir Karlos's sword translated it.",
+  "img": "",
+  "kind": "item",
+  "order": 130,
+  "scene": "",
+  "sub": "The party",
+  "title": "The book of clones",
+  "wiki": ""
+ },
+ "it17": {
+  "at": 1798294935140,
+  "body": "A black feather, given to Nurion by Raven at the Four Dolphins Fountain. With it the party can reach him.",
+  "img": "",
+  "kind": "item",
+  "order": 140,
+  "scene": "",
+  "sub": "Nurion",
+  "title": "Raven's feather",
+  "wiki": ""
+ },
+ "it21": {
+  "at": 1798294935140,
+  "body": "An arm of metal with a blunderbuss inside. It cost two thousand gold, the signature of the Sultana, and Agamemnon. She will call him by sending stone when it is finished.",
+  "img": "",
+  "kind": "item",
+  "order": 170,
+  "scene": "",
+  "sub": "Being made by Esmeralda",
+  "title": "The arm of Sir Karlos",
+  "wiki": ""
+ },
+ "it22": {
+  "at": 1798294935140,
+  "body": "Manshoon gave it to them himself, over tea. It leads to the Scar of the Earth. Copies of it went out with every company of the expedition.",
+  "img": "",
+  "kind": "item",
+  "order": 180,
+  "scene": "",
+  "sub": "The party",
+  "title": "Manshoon's map",
+  "wiki": ""
+ },
+ "it23": {
+  "at": 1798294935138,
+  "body": "Erelith took it from the body of a cultist in the Zhentarim headquarters in Scardale. Medivh had told her to look for one. The demon in Sir Karlos's sword has a dagger exactly like it.",
+  "img": "",
+  "kind": "item",
+  "order": 45,
+  "scene": "",
+  "sub": "Erelith",
+  "title": "The ritual dagger",
+  "wiki": ""
+ },
+ "it24": {
+  "at": 1798294935138,
+  "body": "The book through which all her magic comes. On one page there is nothing but a great eye. If she lays her hand on it, she can speak with Medivh.",
+  "img": "",
+  "kind": "item",
+  "order": 48,
+  "scene": "",
+  "sub": "Erelith",
+  "title": "Erelith's book",
+  "wiki": ""
+ },
  "lusaemnow": {
   "at": 1798289215717,
   "body": "A knight in ancient armour who rides a silver dragon and hardly ever speaks. He was first seen in the Manshoon Wars, bringing Manshoon's scattered treasures back to him, and he left no temple or monastery standing on his way. He killed the monster hunters who were Alex Kai's friends.\n\nHe has fought the party in the council chamber of Archendale, and he struck down Myrna Nor in her own refuge. They have never beaten him, only outlasted him.",
@@ -88,16 +275,16 @@
   "title": "Manshoon",
   "wiki": "https://forgottenrealms.fandom.com/wiki/Manshoon"
  },
- "os01": {
-  "at": 1798289174533,
-  "body": "Before any of this there was another company. They were monster hunters, some of them Harpers, and they were very good at it.\n\nThey had one difficulty. Wherever they went, he was already there. He was a knight in ancient armour who rode a silver dragon and never spoke. They knew only his name, which was Lusaem.\n\nThe first time, a cave flooded and washed them all out onto a beach, half drowned. He was waiting for them there. He took their hunting gear, their compasses, everything they needed for their work, and he flew away without a word. It was a warning, and it was plain enough. They did not take it. What none of them knew was that every monster they hunted was bound to something that had once belonged to Manshoon.\n\nHe stood in their way again, and then again, and they grew angrier each time. In the end one of them could bear it no longer, and she attacked him. He only defended himself. She was dead before she reached the ground.\n\nAfter that nobody was thinking clearly. They saw their friend lying there and threw themselves at him, all of them together, blind with grief. He killed them one by one.\n\nA single hunter got away, because he was faster than anyone has a right to be. He was a monk, and he ran until he could not hear anything behind him, and then he stopped, and swore that he would find that knight again and make him answer for his friends.\n\nHis name was Alex Kai.",
+ "songal": {
+  "at": 1798289198270,
+  "body": "She rules from Calimport, and she is a wizard as well as a queen. When she came to the throne she outlawed slavery, and she has beaten every rebellion of the nobles since. She likes to walk among travellers in disguise, because that is where the best news is.\n\nWith the help of a gold dragon she bound the whole city with an oath, so that no thinking being inside it can harm another. She is a friend of the party, writes to Luther, and is sending an expedition to the Scar of the Earth.",
+  "em": "e2",
   "img": "",
-  "kind": "session",
-  "order": 5,
-  "part": "Before the story",
+  "kind": "npc",
+  "order": 20,
   "scene": "",
-  "sub": "Before the story began",
-  "title": "One-shot: The Monster Hunters",
+  "sub": "Sultana of Calimshan",
+  "title": "Sultana Songal",
   "wiki": ""
  },
  "pc1": {
@@ -182,19 +369,6 @@
   "title": "Sir Karlos the Bold",
   "wiki": ""
  },
- "pl1": {
-  "at": 0,
-  "body": "Nothing recorded here yet.",
-  "img": "",
-  "kind": "place",
-  "order": 0,
-  "scene": "",
-  "sub": "",
-  "title": "Waterdeep",
-  "wiki": "",
-  "x": 230,
-  "y": 240
- },
  "pl2": {
   "at": 0,
   "body": "Nothing recorded here yet.",
@@ -233,6 +407,18 @@
   "wiki": "",
   "x": 300,
   "y": 590
+ },
+ "os01": {
+  "at": 1798289174533,
+  "body": "Before any of this there was another company. They were monster hunters, some of them Harpers, and they were very good at it.\n\nThey had one difficulty. Wherever they went, he was already there. He was a knight in ancient armour who rode a silver dragon and never spoke. They knew only his name, which was Lusaem.\n\nThe first time, a cave flooded and washed them all out onto a beach, half drowned. He was waiting for them there. He took their hunting gear, their compasses, everything they needed for their work, and he flew away without a word. It was a warning, and it was plain enough. They did not take it. What none of them knew was that every monster they hunted was bound to something that had once belonged to Manshoon.\n\nHe stood in their way again, and then again, and they grew angrier each time. In the end one of them could bear it no longer, and she attacked him. He only defended himself. She was dead before she reached the ground.\n\nAfter that nobody was thinking clearly. They saw their friend lying there and threw themselves at him, all of them together, blind with grief. He killed them one by one.\n\nA single hunter got away, because he was faster than anyone has a right to be. He was a monk, and he ran until he could not hear anything behind him, and then he stopped, and swore that he would find that knight again and make him answer for his friends.\n\nHis name was Alex Kai.",
+  "img": "",
+  "kind": "session",
+  "order": 5,
+  "part": "Before the story",
+  "scene": "",
+  "sub": "Before the story began",
+  "title": "One-shot: The Monster Hunters",
+  "wiki": ""
  },
  "se01": {
   "at": 1798277400000,
@@ -508,18 +694,6 @@
   "scene": "",
   "sub": "Beneath the Scar of the Earth",
   "title": "Session 22: The Lantern",
-  "wiki": ""
- },
- "songal": {
-  "at": 1798289198270,
-  "body": "She rules from Calimport, and she is a wizard as well as a queen. When she came to the throne she outlawed slavery, and she has beaten every rebellion of the nobles since. She likes to walk among travellers in disguise, because that is where the best news is.\n\nWith the help of a gold dragon she bound the whole city with an oath, so that no thinking being inside it can harm another. She is a friend of the party, writes to Luther, and is sending an expedition to the Scar of the Earth.",
-  "em": "e2",
-  "img": "",
-  "kind": "npc",
-  "order": 20,
-  "scene": "",
-  "sub": "Sultana of Calimshan",
-  "title": "Sultana Songal",
   "wiki": ""
  }
 }
