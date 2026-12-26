@@ -791,14 +791,15 @@
  },
  "lethchauntos": {
   "body": "History calls him Lethchauntos the Black, and remembers a monster who armed warlords and wrote a book of poisons. His own diary tells a different story. The warlords he served were evil. He was not.\n\nHe was a young orc named Nath, who fled the Sword Mountains with his wife Ona and their children when the priest Wund began building a kingdom there. Wund did not forgive him. While Nath was away, his family was put to death with poison. After that he wore only black, and answered only to Lethchauntos, and he spent twenty years studying the poisons that had killed them. That is what the Nathlum was. He wrote it to find the cures, and never to do harm.\n\nThe party found him among his books in the hidden library beneath Cormanthor. With him were his axe, the Nathlum, his diary, and a mauve eye in a sphere of glass.",
-  "img": "",
+  "img": "ba0328b64a1df6b95a0b90a6.webp",
   "kind": "npc",
   "order": 106,
   "scene": "",
   "sub": "The orc wizard remembered as Lethchauntos the Black",
   "title": "Nath",
   "wiki": "https://forgottenrealms.fandom.com/wiki/Lethchauntos",
-  "at": 1798297893756
+  "cut": "",
+  "at": 1798299758735
  },
  "gamp": {
   "body": "An old and unhurried treant who let the party cross his forest in exchange for a favour. He took a liking in Nurion and gave him the Staff of the Python, and led them all to his sick friend.",
