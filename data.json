@@ -731,5 +731,16 @@
   "title": "Ghaunadaur",
   "wiki": "https://forgottenrealms.fandom.com/wiki/Ghaunadaur",
   "at": 1798296765974
+ },
+ "luther": {
+  "body": "A hard, methodical man, and a good one, who loves his people deeply. He grew up with Sir Karlos. When Karlos took the road of the paladin, Luther chose politics, believing that it was the way to make their city better.\n\nManshoon wore his face while the true Luther lay in his own dungeon. After the party freed him, he stayed behind in Myrna's tower so that no one would raise the alarm.",
+  "img": "",
+  "kind": "npc",
+  "order": 100,
+  "scene": "",
+  "sub": "Head of the council of Archendale",
+  "title": "Luther",
+  "wiki": "",
+  "at": 1798296779671
  }
 }
