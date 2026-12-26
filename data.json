@@ -985,14 +985,15 @@
  },
  "ellen": {
   "body": "Sir Karlos left his shield with her, and came back for it, and ordered shoes for Agamemnon. Erelith paid part of the price with a prophecy: a great ship was coming, and it would be good for trade. The ship was the Barracuda. No one knows what became of Ellen.",
-  "img": "",
+  "img": "12c53eb7d22a62dc54b3ecd7.webp",
   "kind": "npc",
   "order": 160,
   "scene": "",
   "sub": "Blacksmith in Starmantle",
   "title": "Ellen",
   "wiki": "",
-  "at": 1798297893756
+  "cut": "",
+  "at": 1798301746842
  },
  "agamemnon": {
   "body": "A mule. Sir Karlos has had him since he was a boy. When Karlos became a paladin, the power of Helm made Agamemnon a spirit who could be called at any time. Then Helm left Karlos, and Agamemnon stayed. He cannot be summoned any more, so he went wherever Karlos went, on foot, like any other mule.\n\nIn Calimport, with a heavy heart, Karlos gave him to Esmeralda as part of the price of a new arm.",
