@@ -708,5 +708,17 @@
   "title": "Father Stuart's Journal",
   "wiki": "",
   "at": 1798296735850
+ },
+ "eldath": {
+  "body": "Goddess of peace, of springs and pools and the hush of deep groves. The old tales say she was a water spirit, prayed to by people who needed calm, and that she accepted godhood when it was offered. When Silvanus raged against Malar, she was the one who helped to stay his hand.\n\nShe does no violence and asks her followers to do none. In the War in Heaven she stood with the mortals all the same.",
+  "em": "e7",
+  "img": "",
+  "kind": "npc",
+  "order": 70,
+  "scene": "",
+  "sub": "The Quiet One, goddess of peace",
+  "title": "Eldath",
+  "wiki": "https://forgottenrealms.fandom.com/wiki/Eldath",
+  "at": 1798296758558
  }
 }
