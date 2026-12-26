@@ -837,14 +837,15 @@
  },
  "raven": {
   "body": "Once he was a wizard of the Dalelands and a friend of Myrna Nor. He seemed to betray them all when he joined the Zhentarim, but he and his company were spies. Manshoon found out, sent them into an empty field, and burned them with hellfire.\n\nTheir hatred brought them back as revenants. Raven alone kept his mind, because he made a pact with Pazuzu before the change was complete. He wanted only to free his friends from the prison where the Zhentarim had chained them, and with the help of the party he has done it. He gave Nurion a feather, so that they can call on him.",
-  "img": "",
+  "img": "a2a29df754c5ba12cd5ce84a.webp",
   "kind": "npc",
   "order": 118,
   "scene": "",
   "sub": "The most feared name in Scardale",
   "title": "Raven",
   "wiki": "",
-  "at": 1798297893756
+  "cut": "",
+  "at": 1798299930850
  },
  "helm": {
   "body": "The god of guardians and protectors, called the Watcher and the Vigilant One. Sir Karlos was his paladin. When Karlos took up the demon's sword, Helm took his eyes.",
