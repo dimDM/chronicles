@@ -278,16 +278,17 @@
   "at": 1798299568885
  },
  "songal": {
-  "at": 1798289198270,
   "body": "She rules from Calimport, and she is a wizard as well as a queen. When she came to the throne she outlawed slavery, and she has beaten every rebellion of the nobles since. She likes to walk among travellers in disguise, because that is where the best news is.\n\nWith the help of a gold dragon she bound the whole city with an oath, so that no thinking being inside it can harm another. She is a friend of the party, writes to Luther, and is sending an expedition to the Scar of the Earth.",
   "em": "e2",
-  "img": "",
+  "img": "d499d078bad849b13ab25c61.webp",
   "kind": "npc",
   "order": 20,
   "scene": "",
   "sub": "Sultana of Calimshan",
   "title": "Sultana Songal",
-  "wiki": ""
+  "wiki": "",
+  "cut": "",
+  "at": 1798300054778
  },
  "pc1": {
   "at": 1798289187218,
