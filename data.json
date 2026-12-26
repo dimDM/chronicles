@@ -809,14 +809,15 @@
  },
  "gamp": {
   "body": "An old and unhurried treant who let the party cross his forest in exchange for a favour. He took a liking in Nurion and gave him the Staff of the Python, and led them all to his sick friend.",
-  "img": "",
+  "img": "57cc5170277b53f1f3198579.webp",
   "kind": "npc",
   "order": 108,
   "scene": "",
   "sub": "Treant of Cormanthor",
   "title": "Gump",
   "wiki": "",
-  "at": 1798298110952
+  "cut": "",
+  "at": 1798300652578
  },
  "kirkland": {
   "body": "He came to the council at Midsummer with Southord as his bodyguard.",
