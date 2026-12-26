@@ -879,14 +879,15 @@
  },
  "karsus": {
   "body": "He wrote half of the book about cloning that the party found in the Zhentarim headquarters. The other half was Manshoon's.",
-  "img": "",
+  "img": "13e7d36f100201030dd32ba9.webp",
   "kind": "npc",
   "order": 132,
   "scene": "",
   "sub": "A great wizard of long ago",
   "title": "Karsus",
   "wiki": "",
-  "at": 1798297893756
+  "cut": "",
+  "at": 1798300942528
  },
  "sworddemon": {
   "body": "It lives in the black longsword of Sir Karlos. It gives him sight, it reads forgotten languages, and it makes very generous offers. It will not say what it is called. After the death of Father Stuart it lent Sir Karlos the rage of demons. Each time he uses it, blood must be spilled as an offering, and if it is not an enemy's, it must be his own. It took his fear as well. When he raged and spilled no blood, it made him pay with a part of his own life. In exchange for his left arm it gave him eyes that no disguise can deceive, and he no longer needs the sword to see.",
