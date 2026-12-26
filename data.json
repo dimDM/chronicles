@@ -760,7 +760,7 @@
   "at": 1798303563270
  },
  "myrna": {
-  "body": "She gathered news for Luther, and it was she who brought the party together. A student of Elminster, she was trusted by him with a gem that turned out to be a map. She grew up beside Powell Niccam, who was almost a sister to her.\n\nLusaem struck her down when Manshoon took the gem. The party carried her to safety in the Arch Wood, and she speaks to them now by sending stone.",
+  "body": "She is the right hand of Luther, and it was she who brought the party together. A student of Elminster, she was trusted by him with a gem that turned out to be a map. She grew up beside Powell Niccam, who was almost a sister to her.\n\nLusaem struck her down when Manshoon took the gem. The party carried her to safety in the Arch Wood, and she speaks to them now by sending stone.\n\nShe strives to unite the Dalelands once more. Yet she won't give up on her childhood friend.",
   "img": "6145149d9590ba97f326a32d.webp",
   "kind": "npc",
   "order": 102,
@@ -769,7 +769,7 @@
   "title": "Myrna Nor",
   "wiki": "https://forgottenrealms.fandom.com/wiki/Myrna_Nor",
   "cut": "",
-  "at": 1798300470314
+  "at": 1798321798534
  },
  "powell": {
   "body": "She and Myrna Nor studied together under Elminster and were nearly sisters. Powell chose Manshoon's side. The party captured her in the library of Lethchauntos and brought her back to Archendale.\n\nLater she came to Myrna's window and told them where to find her. She did it for Myrna's sake, and said so.",
