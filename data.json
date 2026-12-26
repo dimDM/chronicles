@@ -1329,5 +1329,17 @@
   "x": 520,
   "y": 600,
   "at": 1798297893756
+ },
+ "ch01": {
+  "body": "The first sound the world ever heard was wings.\n\nThere was no one to write down the year, so no one ever has. Ao, who stands above all things and explains himself to none of them, had shaped a single world and called it Abeir-Toril, and for an age beyond counting it belonged to the dragons. They hatched on mountains still warm from their making. They quarrelled over coastlines that had no names, and slept through centuries the way a cat sleeps through an afternoon. The oldest of them, it is said, could remember the first rain, and thought it overrated.\n\nThe gods came second. They found the sky already occupied, and they never quite forgave it. A dragon would bargain with a god, or fight one, or simply look at one for a long moment and go back to sleep. What it would not do was kneel.\n\nThen, last and smallest, came the people. They were cold and hungry and frightened of the dark, and they looked up. The gods, who had waited so long for someone to look up, leaned down out of the heavens and gave them fire, and harvests, and names to whisper when a child was sick. In return they asked only to be loved.\n\nIt seemed, at the time, a very small price. For thousands of years it was paid gladly, on knees, in candlelight, in every tongue of Faerûn. Kingdoms rose on it. Kingdoms fell, and prayed harder.\n\nAnd in all those years nobody asked the question that the dragons, watching from their mountains, had been turning over since the beginning. What would the gods do on the day one of these little creatures stood up?",
+  "era": "ancient",
+  "img": "",
+  "kind": "chapter",
+  "order": 10,
+  "scene": "void",
+  "sub": "",
+  "title": "Before There Were Prayers",
+  "wiki": "",
+  "at": 1798302594067
  }
 }
