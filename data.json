@@ -713,15 +713,15 @@
  },
  "luther": {
   "body": "A hard, methodical man, and a good one, who loves his people deeply. He grew up with Sir Karlos. When Karlos took the road of the paladin, Luther chose politics, believing that it was the way to make their city better.\n\nManshoon wore his face while the true Luther lay in his own dungeon. After the party freed him, he stayed behind in Myrna's tower so that no one would raise the alarm.",
-  "img": "a74aad23724ff4f25325c02d.webp",
+  "img": "1b99d5f145d08eb3b015e811.webp",
   "kind": "npc",
   "order": 100,
   "scene": "",
   "sub": "Head of the council of Archendale",
   "title": "Luther",
   "wiki": "",
-  "cut": "cut",
-  "at": 1798299691056
+  "cut": "",
+  "at": 1798300404789
  },
  "elminster": {
   "body": "The most famous wizard in Faerûn, an archmage of enormous power who has lived for many centuries and makes his home in Shadowdale. He is an old enemy of Manshoon.\n\nMyrna Nor and Powell Niccam were his apprentices, and he gave Myrna the gem to protect.",
