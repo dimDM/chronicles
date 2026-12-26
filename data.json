@@ -867,14 +867,15 @@
  },
  "nord": {
   "body": "He runs the Singing Siren in Scardale, and he is one of the exiles who still dream of raising Tethyamar again. He knew Southord for a countryman by his clothes and his beard, and he arranged the meeting with Raven, though he warned the party against it.",
-  "img": "",
+  "img": "5ccb1545b012a9a1c7891585.webp",
   "kind": "npc",
   "order": 126,
   "scene": "",
   "sub": "Dwarf, keeper of the Singing Siren",
   "title": "Nord",
   "wiki": "",
-  "at": 1798297893756
+  "cut": "",
+  "at": 1798300777540
  },
  "goldlock": {
   "body": "He travelled with the merchant caravan that took Southord in, and died defending it from bandits.",
