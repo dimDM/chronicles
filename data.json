@@ -1055,14 +1055,15 @@
  },
  "medivh": {
   "body": "He wrote the book from which Erelith draws her magic, and he was the first ever to make a pact with That Which Lurks. He wanted knowledge, and he has it. He is always friendly, and always ready to help, if the question is exact enough.\n\nHe has told Erelith that he needs a ritual dagger and a grey book without a title, and that with them he can make his knowledge hers.",
-  "img": "",
+  "img": "2b482fef730d0d1cff0d6aaa.webp",
   "kind": "npc",
   "order": 178,
   "scene": "",
   "sub": "The man in Erelith's book",
   "title": "Medivh",
   "wiki": "",
-  "at": 1798297893756
+  "cut": "",
+  "at": 1798302210024
  },
  "fzhent": {
   "body": "Founded by Manshoon of Zhentil Keep, a web of soldiers, spies, smugglers and merchants that reaches across Faerûn. It broke apart in the Manshoon Wars, when his clones awoke, and it has come together again behind him.",
