@@ -742,5 +742,16 @@
   "title": "Luther",
   "wiki": "",
   "at": 1798296779671
+ },
+ "elminster": {
+  "body": "The most famous wizard in Faerûn, an archmage of enormous power who has lived for many centuries and makes his home in Shadowdale. He is an old enemy of Manshoon.\n\nMyrna Nor and Powell Niccam were his apprentices, and he gave Myrna the gem to protect.",
+  "img": "",
+  "kind": "npc",
+  "order": 112,
+  "scene": "",
+  "sub": "The Sage of Shadowdale",
+  "title": "Elminster",
+  "wiki": "https://forgottenrealms.fandom.com/wiki/Elminster_Aumar",
+  "at": 1798296788983
  }
 }
