@@ -903,14 +903,15 @@
  },
  "jimmy": {
   "body": "An ape who walks and talks like a man, when he is not swinging from the mast to shout at his crew. He is a brilliant sailor, and he took command of the Stallions from Walenna Eventide. Things have gone much better since. He is fond of oranges and short of patience, as his mapmaker found out. He carried the party to Calimport, in return for money, the oranges, and the secrets of Archendale, where his reputation has closed the gates to his caravans.\n\nHe was once one of the Pride Stalkers. When someone threatens his crew he grows to twice his size, and red lightning comes out of his eyes.",
-  "img": "",
+  "img": "f83540eb786a7c2afccb5d73.webp",
   "kind": "npc",
   "order": 142,
   "scene": "",
   "sub": "Captain of the Stallions and the Black Monkey",
   "title": "Captain Jimmy",
   "wiki": "",
-  "at": 1798297893756
+  "cut": "",
+  "at": 1798301163731
  },
  "blackmonkey": {
   "body": "She carries the party from Scardale to Calimport. Southord keeps watch from the mast, Mayvel cooks, Erelith interprets, Nurion plays, Doug is the priest and Sir Karlos stands guard.",
