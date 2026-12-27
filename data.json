@@ -215,7 +215,7 @@
   "wiki": ""
  },
  "it23": {
-  "body": "Erelith took it from the body of a cultist in the Zhentarim headquarters in Scardale. Medivh had told her to look for one. The demon in Sir Karlos's sword has a dagger exactly like it.",
+  "body": "Erelith took it from the cult's chamber in the catacombs of the Cedarspoke cathedral. Medivh had told her to look for one. Wierdly, the devil in the black longsword seems to have a dagger just like that.\n\nEven the most skilled blacksmiths could not make two blades completely identical.",
   "img": "25e7a0c565485c18fd683d7a.webp",
   "kind": "item",
   "order": 45,
@@ -224,7 +224,7 @@
   "title": "The ritual dagger",
   "wiki": "",
   "cut": "",
-  "at": 1798373313328
+  "at": 1798373646086
  },
  "it24": {
   "at": 1798294935138,
