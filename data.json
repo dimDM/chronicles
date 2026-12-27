@@ -1353,5 +1353,16 @@
   "title": "The Manshoon Wars",
   "wiki": "",
   "at": 1798303067981
+ },
+ "walenna": {
+  "body": "A wood elf and a pirate captain, well known in the harbour of Scardale. She commanded the Stallions until Captain Jimmy took her place. She got away from him that night aboard the Serenity.",
+  "img": "",
+  "kind": "npc",
+  "order": 144,
+  "scene": "",
+  "sub": "The captain before Jimmy",
+  "title": "Walenna Eventide",
+  "wiki": "",
+  "at": 1798368476388
  }
 }
