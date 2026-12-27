@@ -215,15 +215,16 @@
   "wiki": ""
  },
  "it23": {
-  "at": 1798294935138,
   "body": "Erelith took it from the body of a cultist in the Zhentarim headquarters in Scardale. Medivh had told her to look for one. The demon in Sir Karlos's sword has a dagger exactly like it.",
-  "img": "",
+  "img": "25e7a0c565485c18fd683d7a.webp",
   "kind": "item",
   "order": 45,
   "scene": "",
   "sub": "Erelith",
   "title": "The ritual dagger",
-  "wiki": ""
+  "wiki": "",
+  "cut": "",
+  "at": 1798373313328
  },
  "it24": {
   "at": 1798294935138,
