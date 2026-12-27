@@ -82,15 +82,15 @@
   "wiki": ""
  },
  "it04": {
-  "at": 1798294935138,
-  "body": "There is a demon inside it, and it never stops talking. It was this sword that first gave Karlos back his sight. By a bargain made inside the sword, he may take refuge there when he is close to death. He does not know the demon's name. The guard who touched the sword in Archendale lost his mind and slaughtered everyone in his path.",
+  "body": "A devil resides inside it, and it never stops talking. It was this sword that first gave Karlos back his sight. By a bargain made inside the sword, he may take refuge there when he is close to death. He does not know the devil's name. The guard who touched the sword in Archendale lost his mind and slaughtered everyone in his path.\n\nWhen blood is spilled the red crystal in the hilt seems to beat... like a heart.",
   "img": "",
   "kind": "item",
   "order": 40,
   "scene": "",
   "sub": "Sir Karlos",
   "title": "The black longsword",
-  "wiki": ""
+  "wiki": "",
+  "at": 1798372635298
  },
  "it08": {
   "at": 1798294935139,
