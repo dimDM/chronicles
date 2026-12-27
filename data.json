@@ -160,15 +160,15 @@
   "wiki": ""
  },
  "it15": {
-  "at": 1798294935140,
-  "body": "A metal gauntlet set with jewels. It lay behind powerful magic in the Zhentarim headquarters in Scardale, until the party found the key on the body of a cultist and took it.",
+  "body": "A metal gauntlet set with jewels. It lay behind powerful magic in the Zhentarim headquarters in Scardale, until the party found the key on the body of a cultist and took it.\n\nEverything, from the description to the place they found it and recent history ties it to the lost gauntlet of Tethyamar. One of the three relics that hold the key to the reclamation of the lost dwarvern empire\n\n*\"Any hand may lift the Crown, and any back may bear the Plate, but it takes a king to wake the iron.\"*",
   "img": "",
   "kind": "item",
   "order": 120,
   "scene": "",
   "sub": "The party",
   "title": "The jewelled gauntlet",
-  "wiki": ""
+  "wiki": "",
+  "at": 1798374639624
  },
  "it16": {
   "at": 1798294935140,
