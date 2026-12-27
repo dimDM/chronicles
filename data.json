@@ -1043,7 +1043,7 @@
   "at": 1798297893756
  },
  "fpride": {
-  "body": "The most famous bounty hunters in Faerûn. They are ruinously expensive, they take their work very seriously, and they have never lost their quarry. Ajani leads them, and Velen Beleren is one of them. Captain Jimmy used to be one of them. They are hunting the party.",
+  "body": "The most famous bounty hunters in Faerûn. They are ruinously expensive, they take their work very seriously, and they have never lost their quarry. Ajani leads them, but even he fails to compare against their combined might. Captain Jimmy used to be one of them. \n\nThey have been known in the past to whistle a tune, tormenting their pray before attacking. They believe that annoucning their pressence makes the chase more...exciting.The tune has outlived the habit. Mothers still hum it to children who will not stay in bed, and sailors will strike a man for whistling it on deck. Those who claim to have heard the real thing agree on only one point: it never sounds close until it is far too late.",
   "img": "",
   "kind": "faction",
   "order": 20,
@@ -1051,7 +1051,7 @@
   "sub": "Bounty hunters",
   "title": "The Pride Stalkers",
   "wiki": "",
-  "at": 1798297893756
+  "at": 1798334389392
  },
  "fharp": {
   "body": "A secret fellowship of spies, bards and wanderers who work against tyrants and never ask to be thanked. Alex Kai was one of them, and so were some of his fellow monster hunters.",
