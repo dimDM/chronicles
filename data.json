@@ -832,7 +832,7 @@
   "at": 1798300706973
  },
  "nord": {
-  "body": "He runs the Singing Siren in Scardale, and he is one of the exiles who still dream of raising Tethyamar again. He knew Southord for a countryman by his clothes and his beard, and he arranged the meeting with Raven, though he warned the party against it.",
+  "body": "He is a simple man who enjoyes the simple thinks. He runs the Singing Siren in Scardale, and he is one of the exiles who still dream of raising Tethyamar again. He has a keen eye for recognising the relics of his kingdom, especially in people. He has connections all around the city, after all, no one threatens the man who pours the drinks.\n\nThe dwarves of Tethyamar depend on him for information. He is tasked with guiding the passing patriots to daggerdale, where the Iron Legion is once again starting to form.\n\n*\"Drink, eat, it's on the house! It is always good to see... family.\"*",
   "img": "5ccb1545b012a9a1c7891585.webp",
   "kind": "npc",
   "order": 126,
@@ -841,7 +841,7 @@
   "title": "Nord",
   "wiki": "",
   "cut": "",
-  "at": 1798332394906
+  "at": 1798332662832
  },
  "karsus": {
   "body": "He wrote half of the book about cloning that the party found in the Zhentarim headquarters. The other half was Manshoon's. According to Medivh he holds the key to deicide",
