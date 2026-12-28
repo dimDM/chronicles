@@ -338,7 +338,6 @@
   "at": 1798462692278
  },
  "pc5": {
-  "at": 1798289192730,
   "body": "A gentle, perhaps naive soul who believes there is good in everyone, yet cannot find it in himself. Under great pressure he transforms into a velociraptor, which he sees as a curse.",
   "img": "",
   "kind": "pc",
@@ -347,9 +346,10 @@
   "persona": "",
   "scene": "",
   "story": "Doug grew up in Starmantle, on the Sea of Fallen Stars. He left it twenty years ago and never expected to go back. His parents were taken up with the higher duties of the temple of Eldath at Cedarspoke, and it was the priest Father Stuart who brought him up and taught him everything he knows. In the Grand Library of Calimport he read about the Primeval Realm, and he believes that his curse comes from there.",
-  "sub": "Human cleric of Eldath",
+  "sub": "The primeval cleric",
   "title": "Doug Jones",
-  "wiki": ""
+  "wiki": "",
+  "at": 1798462744265
  },
  "pc6": {
   "at": 1798289192968,
