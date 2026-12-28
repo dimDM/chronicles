@@ -373,8 +373,8 @@
   "sub": "",
   "title": "Calimport",
   "wiki": "",
-  "x": 300,
-  "y": 590
+  "x": 386.6,
+  "y": 522.5
  },
  "os01": {
   "body": "Before our story began, there was another company. They were monster hunters, some of them Harpers, and they were very good at it.\n\nTheir last great hunt took them to a valley where a hydra had been terrorising the people for months. Tracking it was exhausting and killing it nearly killed them, but at last the creature lay dead in its cave. That was when the roof began to fall.\n\nThey came to their senses on the beach outside. A knight was waiting there. He had pulled every one of them out alive, and he had stayed until the last of them was awake. Without a word he gathered up their hunting gear, their compasses and everything else they needed for their work, and flew away on a silver dragon. It was a warning, and a plain one.\n\nThey ignored it. None of them knew that every monster they hunted was bound to something that had once belonged to Manshoon.\n\nThe knight stood in their way a second time, and a third, and their anger grew with each meeting. In the end one of them could bear it no longer. She attacked him. He only defended himself, but she was dead before she reached the ground.\n\nAfter that, nobody was thinking clearly. Blind with grief, the others threw themselves at him all together. He killed them one by one.\n\nA single hunter got away. While the last of his friends brought the tunnel down on top of the fight to buy him time, the monk ran, and he kept running until his legs gave out. There, alone, he swore that he would find that knight again and make him answer for them all.\n\nHis name was Alex Kai.",
@@ -1108,8 +1108,8 @@
   "sub": "The Dalelands",
   "title": "Archendale",
   "wiki": "",
-  "x": 585,
-  "y": 355,
+  "x": 550.2,
+  "y": 261.3,
   "at": 1798297893756
  },
  "pl6": {
@@ -1121,8 +1121,8 @@
   "sub": "The great forest of the Dalelands",
   "title": "Cormanthor",
   "wiki": "",
-  "x": 625,
-  "y": 262,
+  "x": 568.7,
+  "y": 194.6,
   "at": 1798297893756
  },
  "pl7": {
@@ -1135,8 +1135,8 @@
   "sub": "Cormanthor",
   "title": "Library of Lethchauntos",
   "wiki": "",
-  "x": 800,
-  "y": 208,
+  "x": 562.5,
+  "y": 213.1,
   "at": 1798297893756
  },
  "pl8": {
@@ -1148,8 +1148,8 @@
   "sub": "North of Archendale",
   "title": "Arch Wood",
   "wiki": "",
-  "x": 470,
-  "y": 318,
+  "x": 556.8,
+  "y": 254.8,
   "at": 1798297893756
  },
  "pl9": {
@@ -1161,8 +1161,8 @@
   "sub": "On the road to Scardale",
   "title": "Dun Hill Inn",
   "wiki": "",
-  "x": 735,
-  "y": 372,
+  "x": 577.8,
+  "y": 236.6,
   "at": 1798297893756
  },
  "pl10": {
@@ -1174,8 +1174,8 @@
   "sub": "The Dalelands",
   "title": "Scardale",
   "wiki": "",
-  "x": 850,
-  "y": 300,
+  "x": 602.3,
+  "y": 231.4,
   "at": 1798297893756
  },
  "pl12": {
@@ -1187,8 +1187,8 @@
   "sub": "The Dalelands",
   "title": "Daggerdale",
   "wiki": "",
-  "x": 470,
-  "y": 205,
+  "x": 517.2,
+  "y": 196.3,
   "at": 1798297893756
  },
  "pl11": {
@@ -1200,8 +1200,8 @@
   "sub": "The Dalelands",
   "title": "Deepingdale",
   "wiki": "",
-  "x": 440,
-  "y": 262,
+  "x": 540.8,
+  "y": 247.9,
   "at": 1798297893756
  },
  "pl13": {
@@ -1214,8 +1214,8 @@
   "sub": "Scardale",
   "title": "The Singing Siren",
   "wiki": "",
-  "x": 890,
-  "y": 342,
+  "x": 600.6,
+  "y": 230.5,
   "at": 1798297893756
  },
  "pl14": {
@@ -1228,8 +1228,8 @@
   "sub": "Scardale",
   "title": "Four Dolphins Fountain",
   "wiki": "",
-  "x": 885,
-  "y": 258,
+  "x": 601.0,
+  "y": 232.3,
   "at": 1798297893756
  },
  "pl15": {
@@ -1242,8 +1242,8 @@
   "sub": "Scardale",
   "title": "Zhentarim headquarters",
   "wiki": "",
-  "x": 880,
-  "y": 432,
+  "x": 599.7,
+  "y": 231.4,
   "at": 1798297893756
  },
  "pl16": {
@@ -1255,8 +1255,8 @@
   "sub": "On the Sea of Fallen Stars, near Cedarspoke",
   "title": "Starmantle",
   "wiki": "",
-  "x": 620,
-  "y": 478,
+  "x": 559.8,
+  "y": 314.1,
   "at": 1798297893756
  },
  "pl17": {
@@ -1268,8 +1268,8 @@
   "sub": "In the Gulthmere Forest",
   "title": "Cedarspoke",
   "wiki": "",
-  "x": 560,
-  "y": 535,
+  "x": 572.5,
+  "y": 317.7,
   "at": 1798297893756
  },
  "pl18": {
@@ -1282,8 +1282,8 @@
   "sub": "In the Calim Desert",
   "title": "The Scar of the Earth",
   "wiki": "",
-  "x": 430,
-  "y": 640,
+  "x": 359.5,
+  "y": 512.2,
   "at": 1798297893756
  },
  "pl19": {
@@ -1295,8 +1295,8 @@
   "sub": "Calimshan",
   "title": "The Calim Desert",
   "wiki": "",
-  "x": 520,
-  "y": 600,
+  "x": 368.5,
+  "y": 499.7,
   "at": 1798297893756
  },
  "rs06": {
@@ -1405,5 +1405,13 @@
   "title": "The Cedarspoke Massacre",
   "wiki": "",
   "at": 1798455930440
+ },
+ "map": {
+  "kind": "map",
+  "title": "Map",
+  "img": "7b399694a0843db5be5bcbf2.jpg",
+  "sub": "Map by Johnovick",
+  "wiki": "https://www.reddit.com/r/dndnext/comments/e56gx3/made_a_map_of_faerun_as_of_1492_dr_with_nations/",
+  "at": 1798457310513
  }
 }
