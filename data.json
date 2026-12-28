@@ -800,7 +800,7 @@
  },
  "nord": {
   "body": "He is a simple man who enjoyes the simple thinks. He runs the Singing Siren in Scardale, and he is one of the exiles who still dream of raising Tethyamar again. He has a keen eye for recognising the relics of his kingdom, especially in people. He has connections all around the city, after all, no one threatens the man who pours the drinks.\n\nThe dwarves of Tethyamar depend on him for information. He is tasked with guiding the passing patriots to daggerdale, where the Iron Legion is once again starting to form.\n\nHe knows the location of the crown, one of the three relics. A famous drow merchant seems to display it in his personal collection in Baldur's gate.\n\n*\"Drink, eat, it's on the house! It is always good to see... family.\"*",
-  "img": "5ccb1545b012a9a1c7891585.webp",
+  "img": "c012e5740c7e851d260d6aa1.webp",
   "kind": "npc",
   "order": 126,
   "scene": "",
@@ -808,7 +808,7 @@
   "title": "Nord",
   "wiki": "",
   "cut": "",
-  "at": 1798374748289
+  "at": 1798459125523
  },
  "karsus": {
   "body": "He wrote half of the book about cloning that the party found in the Zhentarim headquarters. The other half was Manshoon's. According to Medivh he holds the key to deicide",
