@@ -309,9 +309,8 @@
   "wiki": ""
  },
  "pc3": {
-  "at": 1798289188301,
   "body": "A dwarf of Tethyamar, the fallen dwarven kingdom whose survivors were scattered when its mines were lost. He carries one dream and one purpose: to win back his kingdom.",
-  "img": "",
+  "img": "f8371b6693a6f664e1f18449.webp",
   "kind": "pc",
   "look": "",
   "order": 30,
@@ -320,7 +319,9 @@
   "story": "Southord was a child when Tethyamar fell. He had seen the great kingdom alive, and he saw it end. What was left of his life he carried to Daggerdale, the nearest town, which was no safe place for anyone and least of all for an orphan. He taught himself how to open a lock and how to stay out of sight. In Daggerdale that was the difference between eating and not eating.\n\nOne day he tried to rob the town's locksmith, an old man who spent his life trying to give his neighbours a door that would hold. He was caught in the act. The locksmith knew at once that this was the boy who had been giving him so much trouble. Then he looked again and saw a starving child. He did not call the guards. He gave him a meal, a bed and a trade.\n\nSouthord stayed for forty years. He trusted the old man, himself and almost nobody else. When the locksmith lay dying, he had one last wish. \"Travel the world, young one. There is so much out there for you to see. Don't stay stuck in this rundown town. Learn to live!\"\n\nSouthord did not understand him. He had a quiet life, food on the table and honest work. What more was there? He took up his master's hammer and went back to the shop.\n\n· · ·\n\nThe town slowly made him one of its own. He pitied its people and grew fond of them, but the threats never stopped, and in the end he could hardly bear the place. Then a merchant guild called Dale's Company came through the gates, with wagons full of trinkets, rare metals and magic. Southord asked to go with them and promised to earn his own keep. He made Daggerdale a promise too. If it ever needed him, he would come back.\n\nHe travelled with them for years. He learned to find a trap before it found him, and to fight whatever came out of the dark. He saw how beautiful the Dalelands were, and how good and how rotten people could be. The old locksmith had been right after all.\n\n· · ·\n\nOn one of those journeys the guild traded with a dwarf named Sven Goldlock, a legionnaire of the Mythrill Legion. Among his goods was a relic whose workmanship Southord had not seen since he was a child. It came from Tethyamar. The Legion, Goldlock told him, existed for one purpose, which was to take the kingdom back.\n\nSouthord thought it was impossible. He also could not stop looking at the relic. He left the guild and followed Goldlock, who told him everything he knew about their lost home, and trained him along the way. Southord would never have admitted it, but he had found a second master.\n\nThey were ambushed by ogres, goblins and drow. Goldlock stood between them and his companions, and he killed nearly all of them before his wounds brought him down. Everyone he had protected was still alive. With his last breath he asked Southord to restore their home and bring glory back to the dwarves.\n\nSouthord promised that he would see it done. He took the name Goldlock, so that it would be there on the day the promise was kept.\n\n· · ·\n\nA promise like that needs more than one dwarf and a hammer. If he was ever going to keep it, he would need power, so he went back to Daggerdale to earn some. He had been away for a long time, and the people there no longer trusted him. Not one of them could deny what he was able to do. Before long the safety of their young lord, Kirkland, had been placed in his hands.",
   "sub": "Dwarf rogue of Tethyamar",
   "title": "Southord Goldlock",
-  "wiki": ""
+  "wiki": "",
+  "cut": "",
+  "at": 1798462009792
  },
  "pc4": {
   "at": 1798289188745,
