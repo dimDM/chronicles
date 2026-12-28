@@ -282,7 +282,6 @@
   "at": 1798458506370
  },
  "pc1": {
-  "at": 1798289187218,
   "body": "A daughter of House Baenre, the first house of Menzoberranzan. Her power comes from Ghaunadaur, the Elder Eye, whom most know only as That Which Lurks.",
   "img": "",
   "kind": "pc",
@@ -291,9 +290,10 @@
   "persona": "",
   "scene": "",
   "story": "Erelith came to Archendale as the Sage of Deepingdale, to protect its lord at the council of the Dalelands.",
-  "sub": "Drow warlock of That Which Lurks",
+  "sub": "The former Sage of Deepingdale",
   "title": "Erelith Baenre",
-  "wiki": ""
+  "wiki": "",
+  "at": 1798462654442
  },
  "pc2": {
   "at": 1798289187802,
