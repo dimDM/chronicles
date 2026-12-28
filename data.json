@@ -324,7 +324,6 @@
   "at": 1798462624038
  },
  "pc4": {
-  "at": 1798289188745,
   "body": "Raised in the underworld of Baldur's Gate, Mayvel has lived a hard life. She learned to steal before she learned to write, because stealing was what kept her alive.",
   "img": "",
   "kind": "pc",
@@ -332,9 +331,11 @@
   "order": 40,
   "persona": "",
   "scene": "",
-  "sub": "Half-orc fighter",
+  "sub": "The scourge of the dragon's cult",
   "title": "Mayvel",
-  "wiki": ""
+  "wiki": "",
+  "story": "",
+  "at": 1798462692278
  },
  "pc5": {
   "at": 1798289192730,
