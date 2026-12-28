@@ -509,8 +509,7 @@
   "at": 1798417751766
  },
  "se10b": {
-  "at": 1798289178332,
-  "body": "There is a page in Erelith's book that she never turns to. It has no words on it. A single great eye fills it from edge to edge.\n\nShe had carried the book ever since she became a warlock, and all her magic flowed through it. On the night the demon of the Dun Hill Inn died, while everyone else was still shaking, she decided that she might at last be worthy of speaking to the one who had given it to her. She opened it at the page with the eye and laid her hand on the pupil.\n\nThe book swallowed her whole.\n\nShe sank through a darkness as thick as tar. After a while some of it stood up. It had shaped itself into a man, or very nearly, for the outline swayed whenever the darkness around it moved.\n\nThis was not her patron. His name was Medivh, he told her, and he was glad of the company. He had written the book she was holding. Long ago he had become the first mortal ever to make a pact with That Which Lurks, and he had served It for many years. Power had never interested him. He had wanted knowledge, and now he had it. Whatever she wished to learn, she had only to ask.\n\nErelith asked him how to kill a god.\n\nMedivh smiled.\n\n\"Karsus,\" he said.\n\nShe would need two things. One was a dagger made for a ritual. The other was a book bound in grey leather, its cover left completely blank so that no one would ever look at it twice. If she brought them to him, everything he knew would be hers.",
+  "body": "There is a page in Erelith's book that she never turns to. It has no words on it. A single great eye fills it from edge to edge.\n\nShe had carried the book ever since she became a warlock, and all her magic flowed through it. On the night the demon of the Dun Hill Inn died, while everyone else was still shaking, she decided that she might at last be worthy of speaking to the one who had given it to her. She opened it at the page with the eye and laid her hand on the pupil.\n\nThe book swallowed her whole.\n\nShe sank through a darkness as thick as tar. After a while some of it stood up. It had shaped itself into a man, or very nearly, for the outline swayed whenever the darkness around it moved.\n\nThis was not her patron. His name was Medivh, he told her, and he was glad of the company. He had written the book she was holding. Long ago he had become the first mortal ever to make a pact with That Which Lurks, and he had served It for many years. Power had never interested him. He had wanted knowledge, and now he had it. Whatever she wished to learn, she had only to ask.\n\nErelith asked him how to kill a god.\n\nEndless rows of impossibly tall bookshelves run by the two at blinding speed yet no sense Erelith had, other than sight, could prove that they were actually there. A book flew open in Medivh's hand.\n\nMedivh smiled.\n\n\"Karsus,\" he said.\n\nShe would need two things. One was a dagger made for a ritual. The other was a book bound in grey leather, its cover left completely blank so that no one would ever look at it twice. If she brought them to him, everything he knew would be hers.",
   "img": "",
   "kind": "session",
   "order": 101,
@@ -518,7 +517,8 @@
   "scene": "",
   "sub": "Inside Erelith's book",
   "title": "Interlude: The Man in the Book",
-  "wiki": ""
+  "wiki": "",
+  "at": 1798418125223
  },
  "se11": {
   "at": 1798289178729,
